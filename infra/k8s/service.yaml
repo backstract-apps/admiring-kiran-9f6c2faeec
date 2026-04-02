@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: admiring-kiran-9f6c2faeec-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: admiring-kiran-9f6c2faeec
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
